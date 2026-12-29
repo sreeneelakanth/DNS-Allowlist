@@ -3,7 +3,7 @@
 ! Description: Allowlist for Essential Domains.
 ! Last modified: 2025-09-15T10:19PM
 !
-@@||gumlet.io^^
+@@||gumlet.io^
 @@||1mg.com^
 @@||proxmox.com^
 @@||showflix.site^
